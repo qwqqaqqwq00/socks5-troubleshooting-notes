@@ -1,10 +1,7 @@
-# Build artifacts
-__pycache__/
-*.py[cod]
-*.so
-
-# Editor / OS
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
+# Rust build artifacts
+reference-impl/target/
+reference-impl/.venv/
+reference-impl/**/*.pem
+reference-impl/**/*.key
+reference-impl/tests/certs/*
+!reference-impl/tests/certs/.gitkeep
